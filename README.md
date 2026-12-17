@@ -44,7 +44,7 @@ Projet réalisé seul.
 
 ## Usage de l'IA
 
-J'ai utilisé Claude tout au long du projet : choix du jeu et des questions, code des parties 1 à 5, explication des notions, aide pour Git. Il a aussi rédigé une grande partie des textes et des interprétations, souvent à partir de mes réponses à ses questions, ainsi que ce README. J'ai exécuté le notebook.
+J'ai utilisé Claude tout au long du projet : choix du jeu et des questions, code des parties 1 à 5, explication des notions, aide pour Git. Il a aussi reformuler une grande partie des textes et des interprétations, souvent à partir de mes réponses, ainsi que ce README. J'ai exécuté le notebook. Claude a aussi relu le dépôt, puis fait le nettoyage final et la dernière exécution.
 
 ## Sources
 
